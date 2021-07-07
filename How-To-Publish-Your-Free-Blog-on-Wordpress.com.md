@@ -15,7 +15,8 @@
 Before making a blog make a list of pages and subpages you want to create on the WordPress site.
 
 ## Create a free domain name
-*  Go to the WordPress website and click on start your website.
+*  Go to the WordPress website and click on | Start your Website |
+| --- |
 *  Enter your Email ID
 *  Choose a username. Choose a name that is available.
 *  Choose a password and click on create your account. It will take you to the domain page where you will create your domain name.
