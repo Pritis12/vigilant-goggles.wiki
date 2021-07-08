@@ -78,6 +78,8 @@ Click on the following options in the list to launch your new site.
   Click on **Save Changes**.
 * Your **Primary menu** is created.
 
+![Create a Menu](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_153312.jpg)
+
 ## Create a Home page
 * Your posts or contents are visible on the Home Page of the website. Every WordPress website has a built-in Home page. 
   You can also create your own Home Page for your site.
