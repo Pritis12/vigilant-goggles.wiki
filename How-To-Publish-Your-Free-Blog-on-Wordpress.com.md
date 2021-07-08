@@ -39,6 +39,8 @@ Before making a blog make a list of pages and subpages you want to create on the
 * Click on the domain name suggested for you as **Free**. Your domain name is created.
 * Click on **Start with a free site**.
 
+![Domain Name](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_152848.jpg)
+
 ## Site Set Up List
 Click on the following options in the list to launch your new site.
 ### Give a name to your site
