@@ -31,6 +31,8 @@ Before making a blog make a list of pages and subpages you want to create on the
 * Choose a username. Choose a name that is available.
 * Choose a password and click on **Create your account**. Your WordPress account is created.
 
+![Create an Account](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_152803.jpg)
+
 ## Create a Free domain name
 * After creating your account you will come to the domain page where you will create your domain name.
 * Type a domain name. For example wordpressblogger.blog
