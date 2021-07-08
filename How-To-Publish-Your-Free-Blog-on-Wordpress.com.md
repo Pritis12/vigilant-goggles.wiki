@@ -1,11 +1,18 @@
-
-
 ## Table of contents
-[Create a free Domain name](#Create-a-free-Domain-name)
+[Summary](#Summary)
+[Create an Account](#Create-an-Account)
+
+[Create a Free domain name](#Create-a-Free-domain-name)
 
 [Site Set up list](#Site-Set-up-list)
 
+[Create A New Page](#Create-A-New-Page)
+
+[Create a Menu](#Create-a-Menu)
+
 [Create a Home page](#Create-a-Home-page)
+
+[How To Use The Page Editor](#How-To-Use-The-Page-Editor)
 
 [Add a post](#Add-a-post)
 
@@ -85,7 +92,7 @@ Click on the following options in the list to launch your new site.
 * Click on **Page editor** and select **Browse all**.
 * Click on **Pattern** to select various writing patterns for your post.
 * Write your post content in the writing format. Give a Title to the post. Use the tools of writing format to make changes in the font of your write-up.
-* Click on **Publish** and your post will be published. Table of contents---
+* Click on **Publish** and your post will be published. [Table of contents](#Table-of-contents)
 * Visit [WordPress.com](https://wordpress.com/) and create your free site.
 
 Did you find this information useful? 
