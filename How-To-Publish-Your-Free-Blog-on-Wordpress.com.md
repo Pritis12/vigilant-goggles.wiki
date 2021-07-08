@@ -112,6 +112,8 @@ Click on the following options in the list to launch your new site.
 * Write your post content in the writing format. Give a Title to the post. Use the tools of writing format to make changes in the font of your write-up.
 * Click on **Publish** and your post will be published. [Table of contents](#Table-of-contents)
 
+![Add a Post](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_153559.jpg)
+
 Visit [WordPress.com](https://wordpress.com/) and create your free site.
 
 Did you find this information useful? 
