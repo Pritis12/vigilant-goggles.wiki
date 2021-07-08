@@ -60,22 +60,23 @@ Click on the following options in the list to launch your new site.
 * Your **Primary menu** is created.
 
 ## Create a Home page
-* Your posts or contents are visible on the Home Page of the website. Every WordPress website has a built in Home page. 
+* Your posts or contents are visible on the Home Page of the website. Every WordPress website has a built-in Home page. 
   You can also create your own Home Page for your site.
-* Create a new page on the **Add Pages** section and name it as a **Home Page**. Link on how to create page---
-* Go to **My Site**. It will prompt you to the dashboard. Click on **Appearance** and click **Customise**. Learn how to add image. Page editor link---
+* Create a new page on the **Add Pages** section and name it as a **Home Page**. [Create A New Page](#Create-A-New-Page)
+* Go to **My Site**. It will prompt you to the dashboard. Click on **Appearance** and click **Customise**. 
+  Learn how to add images. [How To Use The Page Editor](#How-To-Use-The-Page-Editor)
 * Click on **Home page settings**. It will show 2 options **Your latest posts** and **A Static Page**.
 * **Your latest posts** will show all the posts on your default home page. **A Static Page** will show the Home Page of your choice. 
 * Click on **Static Page**. Select the new **Home page** as your home page. Click on **Save changes**. Your new **Home page** will be seen on the website.
 
 ## How To Use The Page Editor
-* On the Dashboard, click on **Pages** on the left side menu. It will show your newly made pages. Learn how to create a page--
-* Click on the drop down menu sign on the right of a page indicated by **3 dots**. Click on **Edit**.
+* On the Dashboard, click on **Pages** on the left side menu. It will show your newly made pages. [Create A New Page](#Create-A-New-Page)
+* Click on the drop-down menu sign on the right of a page indicated by **3 dots**. Click on **Edit**.
 * The plus sign shown on the Page is the **Page Editor**. Click on the Editor. 
-* Click on **Image** and the click on **Upload** to upload an image of your choice. 
+* Click on **Image** and click on **Upload** to upload an image of your choice. 
   You can use the tools shown on the page to modify your image or add a caption.
-* Click on **Video** to add a video on your page. Click on **Insert a URL**. Add the URL of your video and click on the arrow mark beside it. 
-  Your video will be uploaded on the page.
+* Click on **Video** to add a video to your page. Click on **Insert a URL**. Add the URL of your video and click on the arrow mark beside it. 
+  Your video will be uploaded to the page.
 * Click on the **Page editor** and click **Browse all**. You will find different styles of **Blocks** for your page. 
   Choose the blocks or widgets you wish to add as a template for your page.
 
@@ -83,13 +84,10 @@ Click on the following options in the list to launch your new site.
 * On the Dashboard, click on **Posts** on the left side menu. Click on **Add New**. It will show a blank page with a writing format.
 * Click on **Page editor** and select **Browse all**.
 * Click on **Pattern** to select various writing patterns for your post.
-* Write your post content on the writing format. Give a Title to the post. Use the tools of writing format to make changes in the font of your write up.
+* Write your post content in the writing format. Give a Title to the post. Use the tools of writing format to make changes in the font of your write-up.
 * Click on **Publish** and your post will be published. Table of contents---
 * Visit [WordPress.com](https://wordpress.com/) and create your free site.
 
 Did you find this information useful? 
- --- | --- | --- |
-| Yes | No |
-
-Please give your feedback on email.
+Please give your feedback by email.
 [For more information email to Preeti](mailto:priti12suvarna@gmail.com)
