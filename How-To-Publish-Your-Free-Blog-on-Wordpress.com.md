@@ -29,7 +29,7 @@ Before making a blog make a list of pages and subpages you want to create on the
 * Go to [WordPress.com](https://wordpress.com/) and click on **Start your website**.
 * Enter your Email ID.
 * Choose a username. Choose a name that is available.
-* Choose a password and click on **Create your account**. Your WordPress account is created.
+* Choose a password and click on **Create your account**. Your WordPress account is created. [Table of contents](#Table-of-contents)
 
 ![Create an Account](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_152803.jpg)
 
@@ -37,7 +37,7 @@ Before making a blog make a list of pages and subpages you want to create on the
 * After creating your account you will come to the domain page where you will create your domain name.
 * Type a domain name. For example wordpressblogger.blog
 * Click on the domain name suggested for you as **Free**. Your domain name is created.
-* Click on **Start with a free site**.
+* Click on **Start with a free site**. [Table of contents](#Table-of-contents)
 
 ![Domain Name](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_152848.jpg)
 
@@ -64,7 +64,7 @@ Click on the following options in the list to launch your new site.
 * Click on **Blank page**. Add a Title to the page such as **Blog**.
 * Click on **Patterns** on the left-hand side. It will show you some pre-made layouts for the page. 
 * Click on the layout of your choice and click on **Publish** at the top of the page. Your new page is created.
-* Similarly create more pages of your choice like **About**, **Services**, **Portfolio**, **Blog**, **Contact**.
+* Similarly create more pages of your choice like **About**, **Services**, **Portfolio**, **Blog**, **Contact**. [Table of contents](#Table-of-contents)
   You can edit these pages later by using the **Page Editor**. [How To Use The Page Editor](#How-To-Use-The-Page-Editor)
 
 ![Add a Page](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_153104.jpg)
@@ -76,7 +76,7 @@ Click on the following options in the list to launch your new site.
   Choose the menu location as **Primary** and click **Next**. 
 * Click on **Add Items** and start adding all the newly created pages on the **Main Menu**. You can reorder the pages by dragging them up and down.
   Click on **Save Changes**.
-* Your **Primary menu** is created.
+* Your **Primary menu** is created. [Table of contents](#Table-of-contents)
 
 ![Create a Menu](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_153312.jpg)
 
@@ -88,7 +88,7 @@ Click on the following options in the list to launch your new site.
   Learn how to add images with the **Page Editor**. [How To Use The Page Editor](#How-To-Use-The-Page-Editor)
 * Click on **Home page settings**. It will show 2 options **Your latest posts** and **Static Page**.
 * **Your latest posts** will show all the posts on your default home page. **Static Page** will show the Home Page of your choice. 
-* Click on **Static Page**. Select the new **Home page** as your home page. Click on **Save changes**. Your new **Home page** will be seen on the website.
+* Click on **Static Page**. Select the new **Home page** as your home page. Click on **Save changes**. Your new **Home page** will be seen on the website. [Table of contents](#Table-of-contents)
 
 ![Home Page](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_153342.jpg)
 
@@ -101,7 +101,7 @@ Click on the following options in the list to launch your new site.
 * Click on **Video** to add a video to your page. Click on **Insert a URL**. Add the URL of your video and click on the **arrow mark** beside it. 
   Your video will be uploaded to the page.
 * Click on the **Page editor** and click **Browse all**. You will find different styles of **Blocks** for your page. 
-  Choose the blocks or widgets you wish to add as a template for your page.
+  Choose the blocks or widgets you wish to add as a template for your page. [Table of contents](#Table-of-contents)
 
 ![Page Editor](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_153409.jpg)
 
@@ -114,7 +114,7 @@ Click on the following options in the list to launch your new site.
 
 ![Add a Post](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_153559.jpg)
 
-Visit [WordPress.com](https://wordpress.com/) and create your free site.
+Visit [WordPress.com](https://wordpress.com/) and create your free site. [Table of contents](#Table-of-contents)
 
 Did you find this information useful? 
 
