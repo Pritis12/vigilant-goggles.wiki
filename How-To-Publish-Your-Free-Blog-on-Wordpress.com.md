@@ -103,6 +103,8 @@ Click on the following options in the list to launch your new site.
 * Click on the **Page editor** and click **Browse all**. You will find different styles of **Blocks** for your page. 
   Choose the blocks or widgets you wish to add as a template for your page.
 
+![Page Editor](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_153409.jpg)
+
 ## Add A Post
 * On the Dashboard, click on **Posts** on the left side menu. Click on **Add New**. It will show a blank page with a writing format.
 * Click on **Page editor** and select **Browse all**.
