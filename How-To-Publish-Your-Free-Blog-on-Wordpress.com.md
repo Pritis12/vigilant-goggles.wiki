@@ -67,6 +67,8 @@ Click on the following options in the list to launch your new site.
 * Similarly create more pages of your choice like **About**, **Services**, **Portfolio**, **Blog**, **Contact**.
   You can edit these pages later by using the **Page Editor**. [How To Use The Page Editor](#How-To-Use-The-Page-Editor)
 
+![Add a Page](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_153104.jpg)
+
 ## Create a Menu
 * Click on **Appearance** on the left side menu of the dashboard and then click on **Menus**.
 * Click on **Create New Menu**. Choose a name for your menu for example **Main Menu**. 
