@@ -90,6 +90,8 @@ Click on the following options in the list to launch your new site.
 * **Your latest posts** will show all the posts on your default home page. **Static Page** will show the Home Page of your choice. 
 * Click on **Static Page**. Select the new **Home page** as your home page. Click on **Save changes**. Your new **Home page** will be seen on the website.
 
+![Home Page](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_153342.jpg)
+
 ## How To Use The Page Editor
 * On the Dashboard, click on **Pages** on the left side menu. It will show your newly made pages. [Create A New Page](#Create-A-New-Page)
 * Click on the drop-down menu sign on the right of a page indicated by **3 dots**. Click on **Edit**.
