@@ -64,8 +64,7 @@ Click on the following options in the list to launch your new site.
 * Click on **Blank page**. Add a Title to the page such as **Blog**.
 * Click on **Patterns** on the left-hand side. It will show you some pre-made layouts for the page. 
 * Click on the layout of your choice and click on **Publish** at the top of the page. Your new page is created.
-* Similarly create more pages of your choice like **About**, **Services**, **Portfolio**, **Blog**, **Contact**. [Table of contents](#Table-of-contents)
-  You can edit these pages later by using the **Page Editor**. [How To Use The Page Editor](#How-To-Use-The-Page-Editor)
+* Similarly create more pages of your choice like **About**,**Services**,**Portfolio**,**Blog**,**Contact**. You can edit these pages later by using the **Page Editor**. [How To Use The Page Editor](#How-To-Use-The-Page-Editor)
 
 ![Add a Page](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_153104.jpg)
 
