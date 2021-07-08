@@ -18,6 +18,8 @@
 
 [Add a post](#Add-a-post)
 
+![WordPress site](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_152722.jpg)
+
 ## Summary
 WordPress is the most popular website creator in the world. Here is a step-by-step guide to create and publish your free blog on WordPress.
 For more details, you can visit [WordPress.com](https://wordpress.com/)
