@@ -95,8 +95,10 @@ Click on the following options in the list to launch your new site.
 * Click on **Pattern** to select various writing patterns for your post.
 * Write your post content in the writing format. Give a Title to the post. Use the tools of writing format to make changes in the font of your write-up.
 * Click on **Publish** and your post will be published. [Table of contents](#Table-of-contents)
-* Visit [WordPress.com](https://wordpress.com/) and create your free site.
+
+Visit [WordPress.com](https://wordpress.com/) and create your free site.
 
 Did you find this information useful? 
+
 Please give your feedback by email.
 [For more information email to Preeti](mailto:priti12suvarna@gmail.com)
