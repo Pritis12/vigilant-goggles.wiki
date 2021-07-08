@@ -55,6 +55,8 @@ Click on the following options in the list to launch your new site.
 2. Click on **Skip Purchase** at the bottom of the page. 
 3. Click on **start with a free website**. Your Free site is launched. [Table of contents](#Table-of-contents)
 
+![Name your site](https://github.com/Pritis12/vigilant-goggles/blob/main/IMG_20210708_152933.jpg)
+
 ## Create A New Page
 * Some pages will be already available on the dashboard for example Home, About, Contact, Services, etc.
   You can delete the existing pages and create new pages for your site. Click on **Pages** on the left side menu of the dashboard.
