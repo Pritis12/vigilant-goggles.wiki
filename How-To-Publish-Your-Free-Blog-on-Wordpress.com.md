@@ -1,5 +1,6 @@
 ## Table of contents
 [Summary](#Summary)
+
 [Create an Account](#Create-an-Account)
 
 [Create a Free domain name](#Create-a-Free-domain-name)
