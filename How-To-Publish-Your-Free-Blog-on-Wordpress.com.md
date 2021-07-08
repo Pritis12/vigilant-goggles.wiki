@@ -23,13 +23,13 @@ For more details, you can visit [WordPress.com](https://wordpress.com/)
 Before making a blog make a list of pages and subpages you want to create on the WordPress site.
 
 ## Create an Account
-* Go to the [WordPress.com](https://wordpress.com/) and click on **Start your website**.
-* Enter your email ID
-* Choose a username. Choose a name which is available.
+* Go to [WordPress.com](https://wordpress.com/) and click on **Start your website**.
+* Enter your Email ID
+* Choose a username. Choose a name that is available.
 * Choose a password and click on **Create your account**. Your WordPress account is created.
 
 ## Create a Free domain name
-* After creating account you will come to the domain page where you will create your domain name.
+* After creating your account you will come to the domain page where you will create your domain name.
 * Type a domain name. For example wordpressblogger.blog
 * Click on the domain name suggested for you as **Free**. Your domain name is created.
 * Click on **Start with a free site**.
@@ -46,7 +46,7 @@ Click on the following options in the list to launch your new site.
 ### Launch Your Site
 1. On the site set up list click on **Launch your Site** to launch your new site on the internet. 
 2. Click on **Skip Purchase** at the bottom of the page. 
-3. Click on **start with a free website**. Your Free site is launched.
+3. Click on **start with a free website**. Your Free site is launched.  [Table of contents](#Table-of-contents)
 
 ## Create A New Page
 * Some pages will be already available on the dashboard for example Home, About, Contact, Services etc.
